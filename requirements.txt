@@ -1,0 +1,6 @@
+# requirements.txt – Python package dependencies for the video downloader
+asyncyt>=1.5.0       # Async wrapper for yt‑dlp
+yt-dlp>=2023.0.0     # Core video extraction and download engine
+beautifulsoup4>=4.12.0  # HTML parsing
+requests>=2.31.0     # HTTP requests
+lxml>=4.9.0          # Fast HTML/XML parser (recommended for BeautifulSoup)
